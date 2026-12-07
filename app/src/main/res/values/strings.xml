@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TubeSathi</string>
+    <string name="studio_tagline">Hindi YouTube Creator Studio</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_thumbnail">Thumbnail</string>
+    <string name="nav_saved">Saved</string>
+    <string name="btn_generate_pack">Generate Full YouTube Pack</string>
+    <string name="btn_generate_thumbnail">Generate AI Thumbnail</string>
+    <string name="btn_teleprompter">Voice-Over Teleprompter</string>
+    <string name="btn_save_gallery">Save to Gallery</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_copy_all">Copy All</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="saved_to_gallery">Thumbnail saved to Gallery</string>
+</resources>
